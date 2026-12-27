@@ -77,7 +77,7 @@ If this is your first time using the camera, this sequence keeps things simple a
 - **External display (128x32)**: format, lens, battery, film counter, progress bar, and sleep text.
 - **NeoPixel status LED**
   - Blue: no frame progress detected yet.
-  - Red -> green gradient: progress between frames.
+  - Red -> green gradient: progress between frames. The progress bar on the external display shows the same thing, so you do not need to tell the colours apart.
   - Violet: "Load film." or "Roll end."
   - Off: sleep mode.
 
