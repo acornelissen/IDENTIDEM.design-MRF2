@@ -2,7 +2,7 @@
   <title>v2 (MRF-Pro-v8) power switch and buttons harness — J4</title>
   <desc>Wiring diagram for the 8-pin JST-SH connector J4 on the MRF-Pro-v8 main board, which carries one DPDT power switch and two momentary buttons. J4 pin 1, 2, 3 are GND. Pin 4 is EN (Feather J2 pin 11). Pin 5 is the right button, Feather D10 (J2 pin 6). Pin 6 is the left button, Feather D9 (J2 pin 5). Pin 7 is 3.3IN, the Feather 3.3 V source from J1 pins 2 and 3. Pin 8 is 3.3OUT, switched 3.3 V to FPC pin 6. DPDT pole A switches 3.3IN to 3.3OUT. Pole B ties EN to GND to hold the ESP32-S3 in reset when off. Each button connects its GPIO pin to GND when pressed.</desc>
 
-  <rect x="0" y="0" width="1000" height="620" fill="#ffffff"/>
+  <rect x="0" y="0" width="1000" height="648" fill="#ffffff"/>
   <text x="500" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">v2 (MRF-Pro-v8) &#8212; power switch + buttons harness</text>
   <text x="500" y="53" text-anchor="middle" font-size="13" fill="#475569">Main board connector J4 &#183; 8-pin JST-SH 1.0 mm</text>
 
@@ -71,39 +71,40 @@
   <!-- ===================== DPDT switch (6 pins) — shown OFF ===================== -->
   <rect x="640" y="150" width="300" height="224" rx="8" fill="#fff" stroke="#0f172a" stroke-width="1.6"/>
   <text x="790" y="170" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">DPDT power switch &#183; 6 pins</text>
-  <text x="790" y="186" text-anchor="middle" font-size="10.5" fill="#64748b">shown OFF &#183; ganged: one pole makes as the other breaks</text>
+  <text x="790" y="186" text-anchor="middle" font-size="10.5" fill="#64748b">shown OFF &#183; one pole makes as the other breaks</text>
 
   <!-- pole A: OPEN in OFF -> 3.3 V broken -->
   <text x="655" y="212" font-size="10.5" font-weight="600" fill="#b91c1c">Pole A &#183; 3.3 V gate &#8212; <tspan font-weight="700">OPEN</tspan></text>
-  <text x="662" y="233" text-anchor="end" font-size="8" fill="#94a3b8">COM</text>
-  <circle cx="672" cy="240" r="4" fill="#d32f2f"/><text x="662" y="244" text-anchor="end" font-size="9.5" fill="#334155">3.3IN</text>
+  <text x="646" y="234" font-size="8" fill="#64748b">COM</text>
+  <circle cx="672" cy="240" r="4" fill="#d32f2f"/><text x="646" y="253" font-size="9.5" fill="#334155">3.3IN</text>
   <line x1="672" y1="240" x2="736" y2="231" stroke="#d32f2f" stroke-width="2.5"/>
   <text x="752" y="236" font-size="13" font-weight="700" fill="#b91c1c">&#10005;</text>
   <circle cx="780" cy="224" r="4" fill="#d32f2f"/><text x="790" y="228" font-size="9.5" fill="#334155">3.3OUT</text>
   <circle cx="780" cy="258" r="4" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/><text x="790" y="262" font-size="9.5" fill="#94a3b8">n/c</text>
-  <text x="668" y="256" font-size="8.5" font-weight="700" fill="#b91c1c">3.3 V broken</text>
+  <text x="660" y="272" font-size="8.5" font-weight="700" fill="#b91c1c">3.3 V broken</text>
 
   <!-- pole B: CLOSED in OFF -> EN to GND -->
   <text x="655" y="300" font-size="10.5" font-weight="600" fill="#1565c0">Pole B &#183; EN hold-off &#8212; <tspan fill="#047857" font-weight="700">CLOSED</tspan></text>
-  <text x="662" y="321" text-anchor="end" font-size="8" fill="#94a3b8">COM</text>
-  <circle cx="672" cy="328" r="4" fill="#1565c0"/><text x="662" y="332" text-anchor="end" font-size="9.5" fill="#334155">EN</text>
+  <text x="646" y="322" font-size="8" fill="#64748b">COM</text>
+  <circle cx="672" cy="328" r="4" fill="#1565c0"/><text x="646" y="343" font-size="9.5" fill="#334155">EN</text>
   <circle cx="780" cy="312" r="4" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/><text x="790" y="316" font-size="9.5" fill="#94a3b8">n/c</text>
   <line x1="672" y1="328" x2="776" y2="344" stroke="#111827" stroke-width="2.5"/>
-  <circle cx="780" cy="346" r="4" fill="#111827"/><text x="790" y="350" font-size="9.5" fill="#334155">GND</text>
+  <circle cx="780" cy="346" r="4" fill="#111827"/><text x="790" y="361" font-size="9.5" fill="#334155">GND</text>
   <text x="690" y="366" font-size="8.5" font-weight="700" fill="#047857">EN pulled to GND</text>
 
   <!-- ganging bar -->
-  <line x1="726" y1="231" x2="726" y2="336" stroke="#0f172a" stroke-width="1.6" stroke-dasharray="3 3"/>
-  <text x="732" y="286" font-size="8.5" fill="#334155">ganged</text>
+  <line x1="726" y1="233" x2="726" y2="289" stroke="#0f172a" stroke-width="1.6" stroke-dasharray="3 3"/>
+  <line x1="726" y1="305" x2="726" y2="336" stroke="#0f172a" stroke-width="1.6" stroke-dasharray="3 3"/>
+  <text x="732" y="282" font-size="8.5" fill="#334155">ganged</text>
 
   <!-- wires J4 -> switch (orthogonal) -->
   <!-- pin 7 (3.3IN) to pole A COM -->
   <polyline points="272,420 592,420 592,240 668,240" fill="none" stroke="#d32f2f" stroke-width="2.5"/>
-  <text x="470" y="414" font-size="10" fill="#b91c1c">3.3IN (from Feather 3.3 V)</text>
+  <text x="440" y="414" font-size="10" fill="#b91c1c">3.3IN (from Feather 3.3 V)</text>
   <!-- pin 8 (3.3OUT) to pole A used throw; short white gap marks the crossing, no junction -->
   <line x1="603" y1="240" x2="617" y2="240" stroke="#ffffff" stroke-width="4"/>
   <polyline points="272,455 610,455 610,224 776,224" fill="none" stroke="#d32f2f" stroke-width="2.5"/>
-  <text x="470" y="449" font-size="10" fill="#b91c1c">3.3OUT (&#8594; FPC pin 6)</text>
+  <text x="440" y="449" font-size="10" fill="#b91c1c">3.3OUT (&#8594; FPC pin 6)</text>
   <!-- pin 4 (EN) to pole B COM -->
   <polyline points="272,315 574,315 574,328 668,328" fill="none" stroke="#1565c0" stroke-width="2.5"/>
   <text x="410" y="309" font-size="10" fill="#1565c0">EN</text>
@@ -120,13 +121,13 @@
   <circle cx="742" cy="472" r="4" fill="#6a1b9a"/>
   <line x1="742" y1="472" x2="800" y2="472" stroke="#6a1b9a" stroke-width="2.2"/>
   <line x1="770" y1="464" x2="790" y2="464" stroke="#6a1b9a" stroke-width="2.2"/>
-  <circle cx="800" cy="472" r="4" fill="#111827"/><text x="810" y="476" font-size="10" fill="#334155">GND</text>
+  <circle cx="800" cy="472" r="4" fill="#111827"/><text x="810" y="466" font-size="10" fill="#334155">GND</text>
   <!-- left button symbol -->
   <text x="742" y="498" font-size="11" fill="#6a1b9a" font-weight="600">Left &#183; D9</text>
   <circle cx="742" cy="514" r="4" fill="#6a1b9a"/>
   <line x1="742" y1="514" x2="800" y2="514" stroke="#6a1b9a" stroke-width="2.2"/>
   <line x1="770" y1="506" x2="790" y2="506" stroke="#6a1b9a" stroke-width="2.2"/>
-  <circle cx="800" cy="514" r="4" fill="#111827"/><text x="810" y="518" font-size="10" fill="#334155">GND</text>
+  <circle cx="800" cy="514" r="4" fill="#111827"/><text x="810" y="508" font-size="10" fill="#334155">GND</text>
 
   <!-- wires J4 -> buttons -->
   <polyline points="272,350 620,350 620,472 738,472" fill="none" stroke="#6a1b9a" stroke-width="2.5"/>

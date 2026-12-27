@@ -36,7 +36,7 @@
   <text x="94" y="344" text-anchor="middle" font-size="10.5" fill="#64748b">pulls EN low = off</text>
   <!-- EN control -->
   <polyline points="164,328 182,328 182,250 212,250" fill="none" stroke="#475569" stroke-width="2.2" stroke-dasharray="5 4"/>
-  <text x="150" y="232" font-size="11" font-weight="600" fill="#475569">EN</text>
+  <text x="176" y="246" text-anchor="end" font-size="11" font-weight="600" fill="#475569">EN</text>
 
   <!-- Feather / main board -->
   <rect x="196" y="180" width="258" height="330" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
@@ -62,24 +62,28 @@
   <!-- FPC -->
   <rect x="490" y="110" width="44" height="400" rx="4" fill="#eef2f7" stroke="#94a3b8" stroke-width="1.5"/>
   <text x="512" y="104" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">FPC 8-pin</text>
-  <circle cx="512" cy="134" r="4" fill="#d97706"/><text x="512" y="118" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b45309">1</text>
+  <circle cx="512" cy="134" r="4" fill="#d97706"/><text x="512" y="126" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b45309">1</text>
   <circle cx="512" cy="261" r="4" fill="#2563eb"/><text x="512" y="249" text-anchor="middle" font-size="9.5" font-weight="600" fill="#1d4ed8">6</text>
-  <g font-size="9" fill="#94a3b8" text-anchor="end">
-    <text x="485" y="306">also: UART</text>
-    <text x="485" y="330">I&#178;C</text>
-    <text x="485" y="354">GND</text>
+  <g font-size="9" fill="#64748b" text-anchor="middle">
+    <text x="512" y="306">also:</text>
+    <text x="512" y="322">UART</text>
+    <text x="512" y="338">I&#178;C</text>
+    <text x="512" y="354">GND</text>
   </g>
 
   <!-- Breakout -->
   <rect x="560" y="110" width="380" height="400" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
-  <text x="572" y="132" font-size="12.5" font-weight="700" fill="#334155">Breakout &#183; at the sensor</text>
+  <text x="586" y="132" font-size="12.5" font-weight="700" fill="#334155">Breakout &#183; at the sensor</text>
 
   <!-- VBAT into U1 IN -->
   <polyline points="534,134 574,134 574,238 632,238" fill="none" stroke="#d97706" stroke-width="3.5" marker-end="url(#aAmber)"/>
   <text x="582" y="206" font-size="10" fill="#b45309">Cin 1 &#181;F + 10 &#181;F</text>
   <line x1="566" y1="300" x2="582" y2="300" stroke="#d97706" stroke-width="2"/>
   <line x1="569" y1="305" x2="579" y2="305" stroke="#d97706" stroke-width="2"/>
-  <line x1="574" y1="238" x2="574" y2="300" stroke="#d97706" stroke-width="1.4"/>
+  <line x1="574" y1="238" x2="574" y2="276" stroke="#d97706" stroke-width="1.4"/>
+  <line x1="565" y1="276" x2="583" y2="276" stroke="#0f172a" stroke-width="2"/>
+  <line x1="565" y1="282" x2="583" y2="282" stroke="#0f172a" stroke-width="2"/>
+  <line x1="574" y1="282" x2="574" y2="300" stroke="#d97706" stroke-width="1.4"/>
 
   <!-- U1 -->
   <rect x="632" y="214" width="120" height="96" rx="6" fill="#fff" stroke="#475569" stroke-width="2"/>
@@ -95,16 +99,19 @@
   <circle cx="588" cy="261" r="3.5" fill="#2563eb"/>
   <polyline points="588,261 588,438 620,438" fill="none" stroke="#2563eb" stroke-width="2.6" marker-end="url(#aBlue)"/>
   <polyline points="588,261 610,261 610,286 632,286" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#aBlue)"/>
-  <text x="616" y="305" font-size="10" font-weight="600" fill="#1d4ed8">EN slaved to</text>
-  <text x="616" y="318" font-size="10" font-weight="600" fill="#1d4ed8">switched 3.3 V</text>
-  <text x="616" y="331" font-size="9" fill="#64748b">+ R1 100k pulldown</text>
+  <text x="600" y="330" font-size="10" font-weight="600" fill="#1d4ed8">EN slaved to</text>
+  <text x="600" y="343" font-size="10" font-weight="600" fill="#1d4ed8">switched 3.3 V</text>
+  <text x="600" y="356" font-size="9" fill="#64748b">+ R1 100k pulldown</text>
 
   <rect x="620" y="412" width="150" height="52" rx="5" fill="#fff" stroke="#2563eb" stroke-width="2"/>
   <text x="695" y="442" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">Stemma QT (J6)</text>
 
   <!-- 3V3_LIDAR out -->
   <line x1="752" y1="262" x2="812" y2="262" stroke="#059669" stroke-width="3.5"/>
-  <polyline points="790,262 790,318" fill="none" stroke="#059669" stroke-width="1.6"/>
+  <line x1="790" y1="262" x2="790" y2="287" stroke="#059669" stroke-width="1.6"/>
+  <line x1="781" y1="287" x2="799" y2="287" stroke="#0f172a" stroke-width="2"/>
+  <line x1="781" y1="293" x2="799" y2="293" stroke="#0f172a" stroke-width="2"/>
+  <line x1="790" y1="293" x2="790" y2="318" stroke="#059669" stroke-width="1.6"/>
   <line x1="782" y1="318" x2="798" y2="318" stroke="#059669" stroke-width="2"/>
   <line x1="785" y1="323" x2="795" y2="323" stroke="#059669" stroke-width="2"/>
   <text x="744" y="336" font-size="9.5" fill="#047857">47 &#181;F || 1 &#181;F || 100 nF</text>
