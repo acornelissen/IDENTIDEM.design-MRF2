@@ -89,7 +89,7 @@ Marketplace listings (Amazon/AliExpress) change frequently. Treat those links as
 | 128×32 SSD1306 OLED (I2C) | 1 | External status display | [AliExpress search](https://www.aliexpress.com/w/wholesale-128x32-oled-display-ssd1306.html) |
 | JST-SH/Qwiic/STEMMA QT cables | 6-8 (extras if you want to shorten / modify) | I2C daisy-chain and encoder | [Adafruit](https://www.adafruit.com/product/4210) |
 | LiPo cell (3.7V, 820mAh) - 44 x 30.5 x 6.8 mm | 1 | **CHECK POLARITY** | [Amazon](https://www.amazon.co.uk/dp/B082152887) |
-| 8mm momentary button | 2 | Select buttons | [Amazon](https://www.amazon.co.uk/dp/B07S1MNB8C) |
+| 8mm momentary button | 2 | Normally open (NO) | [Amazon](https://www.amazon.co.uk/dp/B07S1MNB8C) |
 | 6mm DPDT slide switch | 1 | Power switch | [Amazon](https://www.amazon.co.uk/dp/B07H9VPK1J) |
 
 ### Components for custom PCBs — connectors

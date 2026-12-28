@@ -34,7 +34,11 @@ before ordering. Cables are the same either way; only the housing on the board d
 
 ## 1. Power switch + buttons harness — J4
 
-One 8-pin JST-SH connector carries the off-board power switch and both momentary buttons. The **buttons are identical on both revisions** (Left = D9, Right = D10, pressing shorts the GPIO to GND). The **switch wiring differs**: v2 adds a full shutdown pole.
+The 8-pin JST-SH connector J4 carries the power switch and both buttons. The switch uses RESET on v1 and EN on v2.
+
+Use two **normally open (NO) momentary buttons** on both revisions. Each connects its input to GND only while pressed. Wire **Right to J4 pin 5 (D10)** and **Left to J4 pin 6 (D9)**.
+
+In the [build video](https://www.youtube.com/watch?v=_sIWXoqOFIU), the button numbers are swapped. Match button 1 to input 1 and button 2 to input 2. The diagrams below use Left and Right to match the firmware.
 
 ### v1 (MRF-Pro-v7.5)
 

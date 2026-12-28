@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 648" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
   <title>v1 (MRF-Pro-v7.5) power switch and buttons harness — J4</title>
-  <desc>Wiring diagram for the 8-pin JST-SH connector J4 on the MRF-Pro-v7.5 main board, which carries the power switch and two momentary buttons. J4 pin 1, 2, 3 are GND. Pin 4 is the Feather RESET line (J1 pin 1). Pin 5 is the right button, Feather D10 (J2 pin 6). Pin 6 is the left button, Feather D9 (J2 pin 5). Pin 7 is the Feather 3.3 V rail. Pin 8 is the switched 3.3 V to FPC pins 1 and 6 and the breakout. The switch gates 3.3 V from pin 7 to pin 8. The DPDT's second pole ties the Feather RESET line (pin 4) to GND to hold the MCU off; v8 replaced the RESET pole with the cleaner EN. Each button connects its GPIO pin to GND when pressed.</desc>
+  <desc>Wiring diagram for the 8-pin JST-SH connector J4 on the MRF-Pro-v7.5 main board, which carries the power switch and two momentary buttons. J4 pin 1, 2, 3 are GND. Pin 4 is the Feather RESET line (J1 pin 1). Pin 5 is the right button, Feather D10 (J2 pin 6). Pin 6 is the left button, Feather D9 (J2 pin 5). Pin 7 is the Feather 3.3 V rail. Pin 8 is the switched 3.3 V to FPC pins 1 and 6 and the breakout. The switch gates 3.3 V from pin 7 to pin 8. The DPDT's second pole ties the Feather RESET line (pin 4) to GND to hold the MCU off; v8 replaced the RESET pole with the cleaner EN. Both buttons are normally open (NO). Each button connects its GPIO pin to GND when pressed.</desc>
 
   <rect x="0" y="0" width="1000" height="648" fill="#ffffff"/>
   <text x="500" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">v1 (MRF-Pro-v7.5) &#8212; power switch + buttons harness</text>
@@ -25,8 +25,8 @@
     <text x="150" y="249" text-anchor="end">GND</text>
     <text x="150" y="284" text-anchor="end">GND</text>
     <text x="150" y="319" text-anchor="end">RESET</text>
-    <text x="150" y="354" text-anchor="end">D10</text>
-    <text x="150" y="389" text-anchor="end">D9</text>
+    <text x="150" y="354" text-anchor="end">Right &#183; D10</text>
+    <text x="150" y="389" text-anchor="end">Left &#183; D9</text>
     <text x="150" y="424" text-anchor="end">3.3 V</text>
     <text x="150" y="459" text-anchor="end">SW 3.3 V</text>
   </g>
@@ -107,17 +107,15 @@
 
   <!-- ===================== buttons ===================== -->
   <rect x="640" y="392" width="300" height="150" rx="8" fill="#fff" stroke="#0f172a" stroke-width="1.6"/>
-  <text x="790" y="416" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">Momentary buttons</text>
-  <text x="790" y="433" text-anchor="middle" font-size="10.5" fill="#64748b">8 mm &#183; press shorts GPIO &#8594; GND</text>
-  <text x="742" y="456" font-size="11" fill="#6a1b9a" font-weight="600">Right &#183; D10</text>
+  <text x="790" y="416" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">Normally open (NO) buttons</text>
+  <text x="790" y="433" text-anchor="middle" font-size="10.5" fill="#64748b">8 mm momentary &#183; press to connect to GND</text>
+  <text x="728" y="467" text-anchor="end" font-size="11" fill="#6a1b9a" font-weight="600">Right &#183; D10</text>
   <circle cx="742" cy="472" r="4" fill="#6a1b9a"/>
-  <line x1="742" y1="472" x2="800" y2="472" stroke="#6a1b9a" stroke-width="2.2"/>
-  <line x1="770" y1="464" x2="790" y2="464" stroke="#6a1b9a" stroke-width="2.2"/>
+  <path d="M738 464 H804 M771 464 v-5" fill="none" stroke="#6a1b9a" stroke-width="2.2"/>
   <circle cx="800" cy="472" r="4" fill="#111827"/><text x="810" y="466" font-size="10" fill="#334155">GND</text>
-  <text x="742" y="498" font-size="11" fill="#6a1b9a" font-weight="600">Left &#183; D9</text>
+  <text x="728" y="509" text-anchor="end" font-size="11" fill="#6a1b9a" font-weight="600">Left &#183; D9</text>
   <circle cx="742" cy="514" r="4" fill="#6a1b9a"/>
-  <line x1="742" y1="514" x2="800" y2="514" stroke="#6a1b9a" stroke-width="2.2"/>
-  <line x1="770" y1="506" x2="790" y2="506" stroke="#6a1b9a" stroke-width="2.2"/>
+  <path d="M738 506 H804 M771 506 v-5" fill="none" stroke="#6a1b9a" stroke-width="2.2"/>
   <circle cx="800" cy="514" r="4" fill="#111827"/><text x="810" y="508" font-size="10" fill="#334155">GND</text>
 
   <polyline points="272,350 620,350 620,472 738,472" fill="none" stroke="#6a1b9a" stroke-width="2.5"/>
