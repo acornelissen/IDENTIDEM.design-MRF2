@@ -62,10 +62,12 @@ jobs:
           PREV_VERSIONS_DIR="prev-firmware-versions"
           mkdir -p "$PREV_VERSIONS_DIR"
 
-          # Find the most recent successful run of this workflow (excluding current)
+          # Find the most recent successful run of this workflow (excluding current).
+          # Only pushes to this repo's main count: a fork's pull request can run a
+          # modified copy of this workflow, and its artifact must never be served.
           PREV_RUN_ID=$(gh api \
-            "repos/${{ github.repository }}/actions/workflows/firmware-updater-pages.yml/runs?status=success&per_page=5" \
-            --jq "[.workflow_runs[] | select(.id != ${{ github.run_id }})][0].id // empty" 2>/dev/null || true)
+            "repos/${{ github.repository }}/actions/workflows/firmware-updater-pages.yml/runs?status=success&event=push&branch=main&per_page=5" \
+            --jq "[.workflow_runs[] | select(.id != ${{ github.run_id }} and .head_repository.full_name == \"${{ github.repository }}\")][0].id // empty" 2>/dev/null || true)
 
           if [ -n "$PREV_RUN_ID" ]; then
             echo "Found previous successful run: $PREV_RUN_ID"
