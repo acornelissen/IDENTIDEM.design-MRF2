@@ -10,6 +10,10 @@ Keep checking back regularly as I keep making improvements as I use my own copy 
 You can [support me on Patreon](https://patreon.com/IDENTIDEMdesign), or just show me your builds and the photos you're making with the camera!
 
 
+## Made with AI
+
+I designed and built this camera myself, starting from Oscar Oweson's Thulium. The exception is recent: AI has massively improved the latest firmware and the [LiDAR sensor library](https://github.com/acornelissen/DTS6012M_UART) it uses. I use my own copy of the camera. I own what's here. I don't let AI write a pile of slop and then forget about it: if something's wrong, it's mine to fix.
+
 ## Repo at a Glance
 
 - `Firmware/` – ESP32-S3 Arduino firmware (full details in `Firmware/README.md`)
