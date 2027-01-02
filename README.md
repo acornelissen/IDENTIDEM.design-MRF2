@@ -12,7 +12,7 @@ You can [support me on Patreon](https://patreon.com/IDENTIDEMdesign), or just sh
 
 ## Made with AI
 
-I designed and built this camera myself, starting from Oscar Oweson's Thulium. The exception is recent: AI has massively improved the latest firmware and the [LiDAR sensor library](https://github.com/acornelissen/DTS6012M_UART) it uses. I use my own copy of the camera. I own what's here. I don't let AI write a pile of slop and then forget about it: if something's wrong, it's mine to fix.
+I designed and built this camera myself, starting from Oscar Oweson's Thulium. The exception is recent: AI has massively improved the latest firmware and the [LiDAR sensor library](https://github.com/acornelissen/DTS6012M_UART) it uses. I use my own copy of the camera. Even though AI helped me create this, I tend to get quite attached to all my projects. This means I keep coming back, improving it, and if it's not good enough, I retire it.
 
 ## Repo at a Glance
 
